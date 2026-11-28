@@ -1,7 +1,5 @@
 <h1 align="center">Habibur Rahman Tanvir</h1>
 
-[26 Nov 2026]: ```আমি কিছুদিন যাবত চরম অসুস্থতার মধ্যে আছি।😭```
-
 ### 💻 MERN Stack Developer | JavaScript Enthusiast
 
 Hi there! 👋  
