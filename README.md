@@ -1,6 +1,6 @@
 <h1 align="center">Habibur Rahman Tanvir</h1>
 
-### 💻 MERN Stack Developer | JavaScript Enthusiast
+### 💻 Full Stack Developer | JavaScript Enthusiast
 
 Hi there! 👋  
 I'm **Habibur Rahman Tanvir**, a passionate developer focused on building modern web applications using the **MERN Stack**. I enjoy solving real-world problems, writing clean code, and continuously learning new technologies.
